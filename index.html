@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Red Moon & Sun Texting Compiler</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="sky">
+      <div class="orb moon"></div>
+      <div class="orb sun"></div>
+      <div class="sparkles"></div>
+    </div>
+
+    <main>
+      <header class="hero">
+        <p class="kicker">red moon + sun vibes</p>
+        <h1>Texting Compilerrrr</h1>
+        <p class="subtitle">
+          End-to-end encrypted, synced in your room, and dressed in blushy cosmic
+          glow.
+        </p>
+      </header>
+
+      <section class="panel">
+        <div class="panel-row">
+          <div class="field">
+            <label for="room">Room name</label>
+            <input id="room" type="text" placeholder="lunar-love" />
+          </div>
+          <div class="field">
+            <label for="passphrase">Secret passphrase</label>
+            <input id="passphrase" type="password" placeholder="your shared secret" />
+          </div>
+          <button id="connect">Sync + Encrypt</button>
+        </div>
+        <div class="panel-row secondary">
+          <p id="status">Choose a room + passphrase to start.</p>
+          <button id="copy" class="ghost">Copy room link</button>
+        </div>
+      </section>
+
+      <section class="chat">
+        <div id="messages" class="messages"></div>
+
+        <form id="composer" class="composer">
+          <div class="field">
+            <label for="alias">Nickname</label>
+            <input id="alias" type="text" placeholder="moonbeam" />
+          </div>
+          <div class="field stretch">
+            <label for="message">Message</label>
+            <textarea id="message" rows="2" placeholder="Say something sweet..."></textarea>
+          </div>
+          <div class="field">
+            <label for="media">Photo / Video</label>
+            <input id="media" type="file" accept="image/*,video/*" />
+          </div>
+          <button type="submit" id="send">Send</button>
+        </form>
+      </section>
+
+      <section class="panel info">
+        <h2>How the magic works</h2>
+        <ul>
+          <li>
+            Messages + media are encrypted in your browser before sync, using
+            AES-GCM + PBKDF2.
+          </li>
+          <li>
+            Sync uses local storage events so multiple tabs stay in dreamy
+            alignment.
+          </li>
+          <li>
+            Share your room name + passphrase privately for the cutest secure
+            rendezvous.
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
